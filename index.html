@@ -123,8 +123,58 @@
         const CHARACTER_ASSETS = {
             mawa:    "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/a6c48361-fc90-4955-a609-141dffa46cdc/Mewa_C2A.png", // 津島真羽 V2
             seishi:  "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/572fa716-30f1-4466-9371-bf67ea300b01/Seishi_C3A.png", // 東條誠士
-            kozueko: "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/946e225f-7cc3-4e56-ba0a-8bc1730e58e7/Shoko_C3A.png"  // 豊川梢子
+            kozueko: "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/946e225f-7cc3-4e56-ba0a-8bc1730e58e7/Shoko_C3A.png", // 豊川梢子
+
+            // TODO: Replace these 3 URLs with your final uploaded character PNG URLs.
+            tengu:   "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/38968090-f71c-4c11-ba77-a030c06f6a58/Tengu_C2A.png", // 大天狗
+            yuki:    "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/21a32a30-50bb-45ef-8764-3405b9f28f74/Yukiko_C2A.png",   // 雪女
+            umibozu: "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/7edee97b-b1e1-44b6-8345-09d4a516819f/Umibozu_C2A.png"     // 海坊主
         };
+
+        const CAST_MEMBERS = [
+            {
+                key: "mawa",
+                name: "津島 真羽",
+                title: "【自称神格・堕天の巫女】",
+                color: "gold",
+                description: "自らを「聖ガミ真羽」と称する。神に棄てられた絶望から、自らが神に成り代わる道を選んだ。高慢で冷徹な声音の裏に、「家に帰りたい」という幼き日の悲痛な願いを隠し持っている。"
+            },
+            {
+                key: "seishi",
+                name: "東條 誠士",
+                title: "【現実の楔・陰陽師】",
+                color: "white",
+                description: "「聖ガミ」を直視できる唯一の人間。呪文を以て牛車を導き、真羽が完全に闇へ堕ちるのを繋ぎ止める。彼女の狂気と人間性の狭間に立つ、冷徹ながらも慈悲深い青年。"
+            },
+            {
+                key: "kozueko",
+                name: "豊川 梢子",
+                title: "【毛倡妓・生贄の娘】",
+                color: "gold",
+                description: "豊川郷・庄屋の娘。信頼していた父の手で祭壇へと捧げられた悲劇の少女。弦の無い古琴を抱え、洞屋から怨念の旋律を奏でる。その記憶は、真羽の魂と激しく共鳴する。"
+            },
+            {
+                key: "tengu",
+                name: "大天狗",
+                title: "【山岳の裁定者・高位霊】",
+                color: "white",
+                description: "山道と古道を見下ろす高位の霊的存在。獣ではなく、誇りと戒律を備えた山の審判者として、真羽の浄化が慈悲なのか、新たな神格の始まりなのかを見極めようとする。"
+            },
+            {
+                key: "yuki",
+                name: "雪女",
+                title: "【凍れる記憶・非人の静寂】",
+                color: "ice",
+                description: "富士の章に現れる白き怪異。暴力ではなく、沈黙、寒気、感情の空白によって人の心を凍らせる。温もりや悲しみすら失われる恐怖を体現する存在。"
+            },
+            {
+                key: "umibozu",
+                name: "海坊主",
+                title: "【駿河湾の海難・名を失ったもの】",
+                color: "sea",
+                description: "駿河湾の霧と黒い海から現れる海の災厄。怪物というより、深海そのものの圧力、消えた船、帰らぬ者たちの記憶が形を得た存在。沼津港の日常を儀式的恐怖へと変える。"
+            }
+        ];
 
         // ==========================================
 
@@ -227,50 +277,47 @@
 					);
                    case 'character':
 					return (
-						<div className="max-w-7xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] font-noto w-full">
-							<div className="text-center mb-16">
+						<div className="max-w-7xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] font-noto w-full max-h-[82vh] overflow-y-auto custom-scroll">
+							<div className="text-center mb-14">
 								<h3 className="text-2xl tracking-[0.5em] text-white font-bold uppercase">Cast List</h3>
 								<p className="text-[10px] text-gray-600 tracking-[0.3em] mt-2 font-cinzel">主要登場人物</p>
 							</div>
-							<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-								{/* 津島 真羽 (Mawa) */}
-								<div className="flex flex-col items-center group">
-									<div className="relative w-full aspect-[3/4] mb-6 border border-red-900/20 p-1 bg-black/40 overflow-hidden">
-										<img src={CHARACTER_ASSETS.mawa} className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100" />
+							<div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-14">
+								{CAST_MEMBERS.map((member) => (
+									<div key={member.key} className="flex flex-col items-center group">
+										<div className={`relative w-full aspect-[3/4] mb-6 border p-1 bg-black/40 overflow-hidden ${
+											member.color === 'white' ? 'border-gray-800' :
+											member.color === 'ice' ? 'border-blue-300/20' :
+											member.color === 'sea' ? 'border-cyan-900/30' :
+											'border-red-900/20'
+										}`}>
+											<img
+												src={CHARACTER_ASSETS[member.key]}
+												className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100"
+												onError={(e) => {
+													e.currentTarget.style.opacity = '0.12';
+													e.currentTarget.style.filter = 'grayscale(1)';
+												}}
+											/>
+											<div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700 shadow-[inset_0_0_35px_rgba(195,163,98,0.16)]"></div>
+										</div>
+										<h4 className={`text-xl font-bold mb-1 ${
+											member.color === 'white' ? 'text-white' :
+											member.color === 'ice' ? 'text-blue-100' :
+											member.color === 'sea' ? 'text-cyan-100' :
+											'text-[#c3a362]'
+										}`}>{member.name}</h4>
+										<p className={`text-[9px] tracking-[0.3em] font-black mb-4 ${
+											member.color === 'white' ? 'text-gray-600' :
+											member.color === 'ice' ? 'text-blue-300/60' :
+											member.color === 'sea' ? 'text-cyan-400/50' :
+											'text-red-900'
+										}`}>{member.title}</p>
+										<p className="text-[11px] leading-relaxed text-gray-500 text-center px-4 opacity-0 group-hover:opacity-100 transition-opacity">
+											{member.description}
+										</p>
 									</div>
-									<h4 className="text-xl font-bold text-[#c3a362] mb-1">津島 真羽</h4>
-									<p className="text-[9px] text-red-900 tracking-[0.3em] font-black mb-4">【自称神格・堕天の巫女】</p>
-									<p className="text-[11px] leading-relaxed text-gray-500 text-center px-4 opacity-0 group-hover:opacity-100 transition-opacity">
-										自らを「聖ガミ真羽」と称する。神に棄てられた絶望から、自らが神に成り代わる道を選んだ。
-										高慢で冷徹な声音の裏に、「家に帰りたい」という幼き日の悲痛な願いを隠し持っている。
-									</p>
-								</div>
-
-								{/* 東條 誠士 (Seishi) */}
-								<div className="flex flex-col items-center group">
-									<div className="relative w-full aspect-[3/4] mb-6 border border-gray-800 p-1 bg-black/40 overflow-hidden">
-										<img src={CHARACTER_ASSETS.seishi} className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100" />
-									</div>
-									<h4 className="text-xl font-bold text-white mb-1">東條 誠士</h4>
-									<p className="text-[9px] text-gray-600 tracking-[0.3em] font-black mb-4 font-cinzel">【現実の楔・陰陽師】</p>
-									<p className="text-[11px] leading-relaxed text-gray-500 text-center px-4 opacity-0 group-hover:opacity-100 transition-opacity">
-										「聖ガミ」を直視できる唯一の人間。呪文を以て牛車を導き、真羽が完全に闇へ堕ちるのを繋ぎ止める。
-										彼女の狂気と人間性の狭間に立つ、冷徹ながらも慈悲深い青年。
-									</p>
-								</div>
-
-								{/* 豊川 梢子 (Kozueko) */}
-								<div className="flex flex-col items-center group">
-									<div className="relative w-full aspect-[3/4] mb-6 border border-red-900/20 p-1 bg-black/40 overflow-hidden">
-										<img src={CHARACTER_ASSETS.kozueko} className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100" />
-									</div>
-									<h4 className="text-xl font-bold text-[#c3a362] mb-1">豊川 梢子</h4>
-									<p className="text-[9px] text-gray-500 tracking-[0.3em] font-black mb-4">【毛倡妓・生贄の娘】</p>
-									<p className="text-[11px] leading-relaxed text-gray-500 text-center px-4 opacity-0 group-hover:opacity-100 transition-opacity">
-										豊川郷・庄屋の娘。信頼していた父の手で祭壇へと捧げられた悲劇の少女。
-										弦の無い古琴を抱え、洞屋から怨念の旋律を奏でる。その記憶は、真羽の魂と激しく共鳴する。
-									</p>
-								</div>
+								))}
 							</div>
 						</div>
 					);
