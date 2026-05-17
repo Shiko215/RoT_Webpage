@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://revenant-tsushima.aurora-studio.org/sitemap.xml

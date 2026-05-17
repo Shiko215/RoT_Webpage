@@ -1,195 +1,139 @@
 <!DOCTYPE html>
-<html lang="zh-HK">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link id="dynamic-favicon" rel="icon" type="image/png" href="https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/6229f51c-567f-45bc-b15d-9ec81b7c5871/41ykdLe0W5L._AC_UF894%2C1000_QL80_.png">
     <title>Revenant of Tsushima | 津島・魂鬼 by Aurora Studio</title>
-    
+    <meta name="description" content="『津島・魂鬼 Revenant of Tsushima』は、Aurora Studioが開発中の一人称視点の江戸怪異・民俗ホラーアドベンチャーです。封印された巫女・津島真羽となり、東海道に連なる呪われた霊的巡礼路を進み、怨霊を鎮めながら古き封印の崩壊の真相を辿ります。">
+    <meta name="author" content="Aurora Studio">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#070304">
+    <link rel="canonical" href="https://revenant-tsushima.aurora-studio.org/">
+    <link rel="alternate" hreflang="ja" href="https://revenant-tsushima.aurora-studio.org/">
+    <link rel="alternate" hreflang="en" href="https://revenant-tsushima.aurora-studio.org/en">
+    <link rel="alternate" hreflang="zh-HK" href="https://revenant-tsushima.aurora-studio.org/zh-hk">
+    <link rel="alternate" hreflang="zh-CN" href="https://revenant-tsushima.aurora-studio.org/zh-cn">
+    <link rel="alternate" hreflang="ko" href="https://revenant-tsushima.aurora-studio.org/ko">
+    <link rel="alternate" hreflang="x-default" href="https://revenant-tsushima.aurora-studio.org/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Revenant of Tsushima | 津島・魂鬼">
+    <meta property="og:title" content="Revenant of Tsushima | 津島・魂鬼 by Aurora Studio">
+    <meta property="og:description" content="Aurora Studioが開発中の一人称視点・江戸怪異民俗ホラーアドベンチャー。封印された巫女・津島真羽となり、呪われた東海道の霊的巡礼路を進む。">
+    <meta property="og:url" content="https://revenant-tsushima.aurora-studio.org/">
+    <meta property="og:image" content="https://revenant-tsushima.aurora-studio.org/og-image.jpg">
+    <meta property="og:locale" content="ja_JP">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Revenant of Tsushima | 津島・魂鬼 by Aurora Studio">
+    <meta name="twitter:description" content="Aurora Studioが開発中の一人称視点・江戸怪異民俗ホラーアドベンチャー。封印された巫女・津島真羽となり、呪われた東海道の霊的巡礼路を進む。">
+    <meta name="twitter:image" content="https://revenant-tsushima.aurora-studio.org/og-image.jpg">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Revenant of Tsushima | 津島・魂鬼",
+  "alternateName": [
+    "Revenant of Tsushima",
+    "津島・魂鬼",
+    "津岛・魂鬼"
+  ],
+  "url": "https://revenant-tsushima.aurora-studio.org/",
+  "inLanguage": "ja",
+  "description": "『津島・魂鬼 Revenant of Tsushima』は、Aurora Studioが開発中の一人称視点の江戸怪異・民俗ホラーアドベンチャーです。封印された巫女・津島真羽となり、東海道に連なる呪われた霊的巡礼路を進み、怨霊を鎮めながら古き封印の崩壊の真相を辿ります。",
+  "genre": [
+    "Japanese folk horror",
+    "First-person adventure",
+    "Atmospheric horror",
+    "Ghost-capturing",
+    "Ritual exploration"
+  ],
+  "gamePlatform": "PC",
+  "applicationCategory": "Game",
+  "operatingSystem": "Windows",
+  "author": {
+    "@type": "Organization",
+    "name": "Aurora Studio",
+    "url": "https://www.aurora-studio.org/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Aurora Studio",
+    "url": "https://www.aurora-studio.org/"
+  }
+}
+    </script>
+
+    <link id="dynamic-favicon" rel="icon" type="image/png" href="https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/6229f51c-567f-45bc-b15d-9ec81b7c5871/41ykdLe0W5L._AC_UF894%2C1000_QL80_.png">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
-    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;900&display=swap');
         @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&display=swap');
 
-        :root {
-            --color-bg: #070304;
-            --color-gold: #c3a362;
-            --color-blood: #8B0000;
-            --color-ether: #2a00ff;
-        }
-
-        body {
-            background-color: var(--color-bg);
-            color: var(--color-gold);
-            font-family: 'Noto Serif JP', serif;
-            margin: 0;
-            overflow: hidden;
-            user-select: none;
-        }
-
-        .font-cinzel { font-family: 'Cinzel', serif; }
-        .font-noto { font-family: 'Noto Serif JP', serif; }
-
-        .panel-texture {
-            background: linear-gradient(to bottom, rgba(26, 5, 8, 0.98), rgba(7, 3, 4, 1)),
-                        url('https://www.transparenttextures.com/patterns/black-scales.png');
-            box-shadow: -20px 0 50px rgba(0,0,0,0.95);
-        }
-
-        .nav-item {
-            position: relative;
-            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            letter-spacing: 0.25em;
-        }
-
-        .nav-item::before {
-            content: '🌙';
-            position: absolute;
-            left: -35px;
-            opacity: 0;
-            color: var(--color-blood);
-            transform: translateX(-10px);
-            transition: all 0.3s ease;
-        }
-
-        .nav-item:hover, .nav-item.active {
-            color: #fff;
-            transform: translateX(12px);
-            text-shadow: 0 0 15px rgba(195, 163, 98, 0.6);
-        }
-
-        .nav-item.active::before { opacity: 1; transform: translateX(0); }
-
-        .ether-active .bg-layer {
-            filter: hue-rotate(240deg) saturate(1.4) contrast(1.3) brightness(0.6);
-        }
-        
-        .ether-glitch {
-            animation: glitch 0.4s infinite;
-            color: var(--color-ether) !important;
-            text-shadow: 2px 0 #ff0055, -2px 0 #00ffff;
-        }
-
-        @keyframes glitch {
-            0% { transform: translate(0); }
-            25% { transform: translate(-1px, 1px); }
-            50% { transform: translate(1px, -1px); }
-            75% { transform: translate(-1px, -1px); }
-            100% { transform: translate(0); }
-        }
-
-		img, .bg-layer {
-			image-rendering: -webkit-optimize-contrast; /* 增強對比與清晰度 */
-			backface-visibility: hidden;               /* 防止縮放時抖動 */
-			will-change: transform, opacity, filter;   /* 預先通知 GPU 進行優化 */
-			transform: translateZ(0);                 /* 強制開啟硬體加速 */
-		}
-
-		/* 針對背景圖層的過渡優化 */
-		.bg-layer {
-			transition: filter 1.5s ease, background-image 1.2s ease-in-out, opacity 0.5s ease;
-		}
-        
-        .custom-scroll::-webkit-scrollbar { width: 2px; }
-        .custom-scroll::-webkit-scrollbar-thumb { background: var(--color-blood); }
+        :root { --color-bg:#070304; --color-gold:#c3a362; --color-blood:#8B0000; --color-ether:#2a00ff; }
+        body { background-color:var(--color-bg); color:var(--color-gold); font-family:'Noto Serif JP','Noto Serif KR',serif; margin:0; overflow-x:hidden; overflow-y:auto; user-select:none; }
+        .font-cinzel { font-family:'Cinzel',serif; }
+        .font-noto { font-family:'Noto Serif JP','Noto Serif KR',serif; }
+        .panel-texture { background:linear-gradient(to bottom, rgba(26,5,8,.98), rgba(7,3,4,1)), url('https://www.transparenttextures.com/patterns/black-scales.png'); box-shadow:-20px 0 50px rgba(0,0,0,.95); }
+        .nav-item { position:relative; transition:all .4s cubic-bezier(.25,.46,.45,.94); letter-spacing:.25em; }
+        .nav-item::before { content:'🌙'; position:absolute; left:-35px; opacity:0; color:var(--color-blood); transform:translateX(-10px); transition:all .3s ease; }
+        .nav-item:hover, .nav-item.active { color:#fff; transform:translateX(12px); text-shadow:0 0 15px rgba(195,163,98,.6); }
+        .nav-item.active::before { opacity:1; transform:translateX(0); }
+        .ether-active .bg-layer { filter:hue-rotate(240deg) saturate(1.4) contrast(1.3) brightness(.6); }
+        .ether-glitch { animation:glitch .4s infinite; color:var(--color-ether)!important; text-shadow:2px 0 #ff0055,-2px 0 #00ffff; }
+        @keyframes glitch { 0%{transform:translate(0)}25%{transform:translate(-1px,1px)}50%{transform:translate(1px,-1px)}75%{transform:translate(-1px,-1px)}100%{transform:translate(0)} }
+        @keyframes fadeIn { from{opacity:0; transform:translateY(12px)} to{opacity:1; transform:translateY(0)} }
+        img,.bg-layer { image-rendering:-webkit-optimize-contrast; backface-visibility:hidden; will-change:transform,opacity,filter; transform:translateZ(0); }
+        .bg-layer { transition:filter 1.5s ease,background-image 1.2s ease-in-out,opacity .5s ease; }
+        .custom-scroll::-webkit-scrollbar { width:2px; }
+        .custom-scroll::-webkit-scrollbar-thumb { background:var(--color-blood); }
+        .seo-fallback { max-width:960px; margin:0 auto; padding:96px 24px 120px; color:#d8c894; background:#070304; line-height:1.9; letter-spacing:.08em; }
+        .seo-fallback h1,.seo-fallback h2 { color:#fff; letter-spacing:.18em; }
+        .seo-fallback p,.seo-fallback li { color:#b9b0a0; }
+        .skip-link { position:absolute; left:-999px; top:16px; z-index:9999; background:#c3a362; color:#070304; padding:8px 12px; border-radius:4px; }
+        .skip-link:focus { left:16px; }
     </style>
 </head>
 <body>
-    <div id="root"></div>
+    <a class="skip-link" href="#seo-content">本文へ移動</a>
+    <main id="root" aria-label="津島・魂鬼 Revenant of Tsushima cinematic website"></main>
+
+    <section id="seo-content" class="seo-fallback" aria-label="作品概要">
+        <h1>Revenant of Tsushima</h1>
+        <p>『津島・魂鬼 Revenant of Tsushima』は、Aurora Studioが開発中の一人称視点の江戸怪異・民俗ホラーアドベンチャーです。封印された巫女・津島真羽となり、東海道に連なる呪われた霊的巡礼路を進み、怨霊を鎮めながら古き封印の崩壊の真相を辿ります。</p>
+        <h2>World: 豊川郷 (Toyokawa Village)</h2>
+        <p>村の異変を調査するプレイヤーは、「旧神社の裏山にある閉ざされた洞屋」で、一人のうら若き少女と出会う。洞屋の壁には幼き日の瓜畑が描かれ、そこには塗り潰されたはずの「禁忌の呪文」が刻まれていた……。</p>
+        <h2>主要登場人物</h2>
+        <ul><li>津島 真羽：自らを「聖ガミ真羽」と称する。神に棄てられた絶望から、自らが神に成り代わる道を選んだ。高慢で冷徹な声音の裏に、「家に帰りたい」という幼き日の悲痛な願いを隠し持っている。</li><li>東條 誠士：「聖ガミ」を直視できる唯一の人間。呪文を以て牛車を導き、真羽が完全に闇へ堕ちるのを繋ぎ止める。</li><li>豊川 梢子：豊川郷・庄屋の娘。信頼していた父の手で祭壇へと捧げられた悲劇の少女。弦の無い古琴を抱え、洞屋から怨念の旋律を奏でる。</li></ul>
+        <h2>Developer</h2>
+        <p>Developer / Publisher: Aurora Studio. Platform: PC. Status: In development.</p>
+    </section>
+
+    <noscript><section class="seo-fallback"><h2>JavaScriptが無効です</h2><p>このサイトの劇場型インターフェースを表示するには JavaScript が必要です。作品概要はこのページ内のテキストで確認できます。</p></section></noscript>
 
     <script type="text/babel">
         const { useState, useEffect, useRef } = React;
 
-        // ==========================================
-        // 👑 首席創辦人 Shiko 專屬設定區
-        // ==========================================
-        
-        const AURORA_A_LOGO = "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/fa0924c2-a73b-426b-ae22-14c6c0444ca4/Aurora.png?content-type=image%2Fpng"; 
+        const AURORA_A_LOGO = "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/fa0924c2-a73b-426b-ae22-14c6c0444ca4/Aurora.png?content-type=image%2Fpng";
         const PROJECT_BRUSH_LOGO = "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/5fea3e5a-92bc-4dfa-bff9-cb246d84009e/RevenantOfTsushima_Logonew_a.png?content-type=image%2Fpng";
         const BGM_URL = "https://audio.squarespace-cdn.com/content/v2/namespaces/website/libraries/68d7b579d57652029ec28fd5/assets/163c1d66-87e2-448f-8232-0b8b4694f0d9/japanese-calm-pianomoon-411035.mp3";
-        
-        const BACKGROUNDS = {
-            home:      { url: 'https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/5378e8bf-f6b8-4380-bd78-ad3a98f9b2aa/RoT_Screenshot_001.png', pos: 'center' },
-            story:     { url: 'https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/48dab9fa-c400-4112-91fa-646e2ffa7c22/RoT_Screenshot_005.png', pos: 'center' },
-            world:     { url: 'https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/177931c6-24ec-4b01-b889-780173348e23/RoT_Screenshot_003.png', pos: 'center' },
-            character: { url: 'https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/d31fc3a3-d0ca-44d9-a901-d482083f08c7/RoT_Cover_202604256.png', pos: 'center' },
-            system:    { url: 'https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/274f0980-6892-4631-a88c-ea37bc03849b/RoT_Screenshot_004.png', pos: 'center' }
-        };
-
-        const CHARACTER_ASSETS = {
-            mawa:    "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/a6c48361-fc90-4955-a609-141dffa46cdc/Mewa_C2A.png", // 津島真羽 V2
-            seishi:  "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/572fa716-30f1-4466-9371-bf67ea300b01/Seishi_C3A.png", // 東條誠士
-            kozueko: "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/946e225f-7cc3-4e56-ba0a-8bc1730e58e7/Shoko_C3A.png", // 豊川梢子
-
-            // TODO: Replace these 3 URLs with your final uploaded character PNG URLs.
-            tengu:   "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/38968090-f71c-4c11-ba77-a030c06f6a58/Tengu_C2A.png", // 大天狗
-            yuki:    "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/21a32a30-50bb-45ef-8764-3405b9f28f74/Yukiko_C2A.png",   // 雪女
-            umibozu: "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/7edee97b-b1e1-44b6-8345-09d4a516819f/Umibozu_C2A.png"     // 海坊主
-        };
-
-        const CAST_MEMBERS = [
-            {
-                key: "mawa",
-                name: "津島 真羽",
-                title: "【自称神格・堕天の巫女】",
-                color: "gold",
-                description: "自らを「聖ガミ真羽」と称する。神に棄てられた絶望から、自らが神に成り代わる道を選んだ。高慢で冷徹な声音の裏に、「家に帰りたい」という幼き日の悲痛な願いを隠し持っている。"
-            },
-            {
-                key: "seishi",
-                name: "東條 誠士",
-                title: "【現実の楔・陰陽師】",
-                color: "white",
-                description: "「聖ガミ」を直視できる唯一の人間。呪文を以て牛車を導き、真羽が完全に闇へ堕ちるのを繋ぎ止める。彼女の狂気と人間性の狭間に立つ、冷徹ながらも慈悲深い青年。"
-            },
-            {
-                key: "kozueko",
-                name: "豊川 梢子",
-                title: "【毛倡妓・生贄の娘】",
-                color: "gold",
-                description: "豊川郷・庄屋の娘。信頼していた父の手で祭壇へと捧げられた悲劇の少女。弦の無い古琴を抱え、洞屋から怨念の旋律を奏でる。その記憶は、真羽の魂と激しく共鳴する。"
-            },
-            {
-                key: "tengu",
-                name: "大天狗",
-                title: "【山岳の裁定者・高位霊】",
-                color: "white",
-                description: "山道と古道を見下ろす高位の霊的存在。獣ではなく、誇りと戒律を備えた山の審判者として、真羽の浄化が慈悲なのか、新たな神格の始まりなのかを見極めようとする。"
-            },
-            {
-                key: "yuki",
-                name: "雪女",
-                title: "【凍れる記憶・非人の静寂】",
-                color: "ice",
-                description: "富士の章に現れる白き怪異。暴力ではなく、沈黙、寒気、感情の空白によって人の心を凍らせる。温もりや悲しみすら失われる恐怖を体現する存在。"
-            },
-            {
-                key: "umibozu",
-                name: "海坊主",
-                title: "【駿河湾の海難・名を失ったもの】",
-                color: "sea",
-                description: "駿河湾の霧と黒い海から現れる海の災厄。怪物というより、深海そのものの圧力、消えた船、帰らぬ者たちの記憶が形を得た存在。沼津港の日常を儀式的恐怖へと変える。"
-            }
-        ];
-
-        // ==========================================
-
-        const MENU_OPTIONS = [
-            { id: 'home',      title: 'HOME',      jp: '序説' },
-            { id: 'story',     title: 'STORY',     jp: '聖ガミ・覚醒' },
-            { id: 'world',     title: 'WORLD',     jp: '豊川郷異聞錄' },
-            { id: 'character', title: 'CHARACTER', jp: '登場人物' },
-            { id: 'system',    title: 'SYSTEM',    jp: '遊戯體系' }
-        ];
+        const BACKGROUNDS = {"home": {"url": "https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/5378e8bf-f6b8-4380-bd78-ad3a98f9b2aa/RoT_Screenshot_001.png", "pos": "center"}, "story": {"url": "https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/48dab9fa-c400-4112-91fa-646e2ffa7c22/RoT_Screenshot_005.png", "pos": "center"}, "world": {"url": "https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/177931c6-24ec-4b01-b889-780173348e23/RoT_Screenshot_003.png", "pos": "center"}, "character": {"url": "https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/d31fc3a3-d0ca-44d9-a901-d482083f08c7/RoT_Cover_202604256.png", "pos": "center"}, "system": {"url": "https://images.squarespace-cdn.com/content/v1/68d7b579d57652029ec28fd5/274f0980-6892-4631-a88c-ea37bc03849b/RoT_Screenshot_004.png", "pos": "center"}};
+        const CHARACTER_ASSETS = {"mewa": "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/a6c48361-fc90-4955-a609-141dffa46cdc/Mewa_C2A.png", "seishi": "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/572fa716-30f1-4466-9371-bf67ea300b01/Seishi_C3A.png", "kozueko": "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/946e225f-7cc3-4e56-ba0a-8bc1730e58e7/Shoko_C3A.png", "tengu": "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/38968090-f71c-4c11-ba77-a030c06f6a58/Tengu_C2A.png", "yuki": "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/21a32a30-50bb-45ef-8764-3405b9f28f74/Yukiko_C2A.png", "umibozu": "https://images.squarespace-cdn.com/content/68d7b579d57652029ec28fd5/7edee97b-b1e1-44b6-8345-09d4a516819f/Umibozu_C2A.png"};
+        const MENU_OPTIONS = [{"id": "home", "title": "HOME", "jp": "序説"}, {"id": "story", "title": "STORY", "jp": "聖ガミ・覚醒"}, {"id": "world", "title": "WORLD", "jp": "豊川郷異聞録"}, {"id": "character", "title": "CHARACTER", "jp": "登場人物"}, {"id": "system", "title": "SYSTEM", "jp": "遊戯体系"}];
+        const CONTENT = {"home_title": "救わぬ神ならば、私が神に成り代わる。。。", "home_quote_prefix": "「私は儀式の残骸などではない。此処の霊脈を統べる主――", "home_quote_highlight": "聖ガミ真羽", "home_quote_suffix": "である。」", "home_sub1": "A Journey of Identity Reconstruction", "home_sub2": "Escape the oppression of godhood, find the path home.", "story_title": "神憑り・覚醒：影蔵殿の幻視", "story_p1": "プレイヤーは幕府に追われる身となった巫女、津島真羽（自称：聖ガミ真羽）となり、若き陰陽師・東條誠士と共に歩む。霊界の異象が渦巻く荒れ果てた村や古道を彷徨う二人。唯一の拠り所は、霊獣が引く牛車のみである。", "story_quote": "「真羽はあの烈火の中で死んだ……。今此処に在るのは、自らを神と擬した化け物だけだ。」", "story_p2": "現実と霊界が重なり合う境界。幕府の追手のみならず、限界を超えた魂の負荷による暴走の恐怖と対峙せよ。「神格」としての超越か、「人間」としての尊厳か――その決断が運命を切り裂く。", "world_title": "World: 豊川郷 (Toyokawa Village)", "world_quote": "「私は、梢子じゃない……」", "world_h4": "サイドストーリー：豊川郷異聞", "world_p1": "村の異変を調査するプレイヤーは、「旧神社の裏山にある閉ざされた洞屋」で、一人のうら若き少女と出会う。洞屋の壁には幼き日の瓜畑が描かれ、そこには塗り潰されたはずの「禁忌の呪文」が刻まれていた……。", "world_event": "【ソウルイベント：真羽の残響】", "world_p2": "豊川郷の「紅黒の歪み」の中で、真羽の人間性が神格への強烈な拒絶反応を起こす。プレイヤーは、彼女を「聖ガミ」として君臨させ続けるか、それとも苦悩に満ちた「真羽」という一人の少女として向き合うか、残酷な選択を迫られる。", "cast_title": "Cast List", "cast_sub": "主要登場人物", "dev_line": "Developer / Publisher: Aurora Studio. Platform: PC. Status: In development."};
+        const CAST_MEMBERS = [{"key": "mewa", "name": "津島 真羽", "title": "【自称神格・堕天の巫女】", "color": "gold", "description": "自らを「聖ガミ真羽」と称する。神に棄てられた絶望から、自らが神に成り代わる道を選んだ。高慢で冷徹な声音の裏に、「家に帰りたい」という幼き日の悲痛な願いを隠し持っている。"}, {"key": "seishi", "name": "東條 誠士", "title": "【現実の楔・陰陽師】", "color": "white", "description": "「聖ガミ」を直視できる唯一の人間。呪文を以て牛車を導き、真羽が完全に闇へ堕ちるのを繋ぎ止める。"}, {"key": "kozueko", "name": "豊川 梢子", "title": "【毛倡妓・生贄の娘】", "color": "gold", "description": "豊川郷・庄屋の娘。信頼していた父の手で祭壇へと捧げられた悲劇の少女。弦の無い古琴を抱え、洞屋から怨念の旋律を奏でる。"}, {"key": "tengu", "name": "大天狗", "title": "【山岳の裁定者・高位霊】", "color": "white", "description": "山道と古道を見下ろす高位の霊的存在。獣ではなく、誇りと戒律を備えた山の審判者として、真羽の浄化を見極めようとする。"}, {"key": "yuki", "name": "雪女", "title": "【凍れる記憶・非人の静寂】", "color": "ice", "description": "富士の章に現れる白き怪異。暴力ではなく、沈黙、寒気、感情の空白によって人の心を凍らせる。"}, {"key": "umibozu", "name": "海坊主", "title": "【駿河湾の海難・名を失ったもの】", "color": "sea", "description": "駿河湾の霧と黒い海から現れる海の災厄。深海そのものの圧力、消えた船、帰らぬ者たちの記憶が形を得た存在。"}];
+        const SYSTEM_ITEMS = [{"t": "神格安定度 (Godhood Stability)", "d": "「聖ガミ」を自称する際、霊力は爆発的に上昇するが、周囲との拒絶反応が増大する。神格に依存しすぎれば、それは人間性の喪失を意味する。"}, {"t": "御守の負荷と社の儀", "d": "亡霊の捕縛は生存のための手段に過ぎない。蓄積された霊魂は常にリスクを孕み、社での儀式を行わねば反噬を招く。"}, {"t": "牛車：二人だけの流動聖域", "d": "真羽と誠士が身を寄せる移動拠点。緩やかに進む車内は、真羽が唯一「人間としての脆弱さ」を見せる場所となる。"}, {"t": "観霊と手印封神", "d": "霊界の残響を暴く能力。正確な手印を刻むことで、暴走する霊脈に干渉し、赦免する。"}];
+        const LANGUAGE_LINKS = [{"label": "日本語", "href": "./index.html"}, {"label": "English", "href": "./index-en.html"}, {"label": "繁體中文", "href": "./index-zhhk.html"}, {"label": "简体中文", "href": "./index-zhcn.html"}, {"label": "한국어", "href": "./index-ko.html"}];
 
         function App() {
             const [activeTab, setActiveTab] = useState('home');
             const [etherSight, setEtherSight] = useState(false);
-            const [isMenuOpen, setIsMenuOpen] = useState(false); 
+            const [isMenuOpen, setIsMenuOpen] = useState(true);
             const [isPlaying, setIsPlaying] = useState(false);
             const audioRef = useRef(null);
 
@@ -198,9 +142,7 @@
                 audio.loop = true;
                 audio.volume = 0.6;
                 audioRef.current = audio;
-                const unlock = () => { if (audio.paused) audio.play().then(() => setIsPlaying(true)).catch(() => {}); };
-                document.addEventListener('click', unlock);
-                return () => document.removeEventListener('click', unlock);
+                return () => audio.pause();
             }, []);
 
             useEffect(() => {
@@ -208,194 +150,120 @@
                 else document.body.classList.remove('ether-active');
             }, [etherSight]);
 
+            const toggleAudio = (e) => {
+                e.stopPropagation();
+                if (!audioRef.current) return;
+                if (isPlaying) {
+                    audioRef.current.pause();
+                    setIsPlaying(false);
+                } else {
+                    audioRef.current.play().then(() => setIsPlaying(true)).catch(() => setIsPlaying(false));
+                }
+            };
+
             const renderContent = () => {
                 switch (activeTab) {
                     case 'home':
                         return (
                             <div className="max-w-4xl px-8 text-center animate-[fadeIn_1s_ease-out] flex flex-col items-center">
                                 <h2 className={`text-3xl md:text-5xl font-light tracking-[0.3em] mb-8 font-noto transition-colors duration-1000 ${etherSight ? 'text-blue-400 drop-shadow-[0_0_10px_rgba(42,0,255,0.8)]' : 'text-red-900'}`}>
-                                    救わぬ神ならば、私が神に成り代わる。。。
+                                    {CONTENT.home_title}
                                 </h2>
                                 <p className="text-sm md:text-base leading-relaxed tracking-[0.2em] text-gray-400 font-noto max-w-2xl mx-auto italic mb-12">
-                                    「私は儀式の残骸などではない。此処の霊脈を統べる主――<span className={etherSight ? 'ether-glitch font-black' : ''}>聖ガミ真羽</span>である。」
+                                    {CONTENT.home_quote_prefix}<span className={etherSight ? 'ether-glitch font-black' : ''}>{CONTENT.home_quote_highlight}</span>{CONTENT.home_quote_suffix}
                                 </p>
                                 <div className="space-y-4 text-gray-500 font-noto text-xs md:text-sm tracking-[0.2em] opacity-80 uppercase">
-                                    <p>A Journey of Identity Reconstruction</p>
-                                    <p>Escape the oppression of godhood, find the path home.</p>
+                                    <p>{CONTENT.home_sub1}</p>
+                                    <p>{CONTENT.home_sub2}</p>
                                 </div>
                             </div>
                         );
-
                     case 'story':
-					return (
-						<div className="max-w-3xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] flex flex-col items-center">
-							<h3 className={`text-xl border-l-4 pl-4 mb-10 tracking-[0.4em] font-noto font-bold ${etherSight ? 'border-blue-600 text-blue-300' : 'border-red-900 text-white'}`}>
-								神憑り・覚醒：影蔵殿の幻視
-							</h3>
-							<div className="space-y-8 text-sm md:text-base leading-loose tracking-[0.15em] text-gray-300 font-noto bg-black/60 p-10 border border-gray-900 backdrop-blur-xl shadow-2xl">
-								<p>
-									プレイヤーは幕府に追われる身となった巫女、津島真羽（自称：聖ガミ真羽）となり、若き陰陽師・東條誠士と共に歩む。
-									霊界の異象が渦巻く荒れ果てた村や古道を彷徨う二人。唯一の拠り所は、霊獣が引く牛車のみである。
-								</p>
-								<p className={`${etherSight ? 'ether-glitch text-lg' : 'text-red-800'} font-bold italic`}>
-									「真羽はあの烈火の中で死んだ……。今此処に在るのは、自らを神と擬した化け物だけだ。」
-								</p>
-								<p>
-									現実と霊界が重なり合う境界。幕府の追手のみならず、限界を超えた魂の負荷（オーバーロード）による暴走の恐怖と対峙せよ。
-									「神格」としての超越か、「人間」としての尊厳か――その決断が運命を切り裂く。
-								</p>
-							</div>
-						</div>
-					);
-
+                        return (
+                            <div className="max-w-3xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] flex flex-col items-center">
+                                <h3 className={`text-xl border-l-4 pl-4 mb-10 tracking-[0.4em] font-noto font-bold ${etherSight ? 'border-blue-600 text-blue-300' : 'border-red-900 text-white'}`}>{CONTENT.story_title}</h3>
+                                <div className="space-y-8 text-sm md:text-base leading-loose tracking-[0.15em] text-gray-300 font-noto bg-black/60 p-10 border border-gray-900 backdrop-blur-xl shadow-2xl">
+                                    <p>{CONTENT.story_p1}</p>
+                                    <p className={`${etherSight ? 'ether-glitch text-lg' : 'text-red-800'} font-bold italic`}>{CONTENT.story_quote}</p>
+                                    <p>{CONTENT.story_p2}</p>
+                                </div>
+                            </div>
+                        );
                     case 'world':
-					return (
-						<div className="max-w-4xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] font-noto flex flex-col items-center">
-							<div className="mb-12 border-b border-red-900/30 pb-8 text-center w-full">
-								<h3 className="text-2xl tracking-[0.5em] mb-4 text-red-800 font-bold uppercase text-center">World: 豊川郷 (Toyokawa Village)</h3>
-								<p className={`text-xs tracking-[0.5em] italic transition-all duration-700 ${etherSight ? 'ether-glitch text-lg text-blue-400' : 'text-gray-600'}`}>
-									「私は、梢子（しょうこ）じゃない……」
-								</p>
-							</div>
-							<div className="grid grid-cols-1 md:grid-cols-2 gap-12 w-full">
-								<div className="space-y-6">
-									<h4 className="text-lg font-bold border-l-4 border-red-900 pl-4 text-white tracking-widest uppercase">サイドストーリー：豊川郷異聞</h4>
-									<p className="text-sm leading-loose tracking-[0.15em] text-gray-400">
-										村の異変を調査するプレイヤーは、「旧神社の裏山にある閉ざされた洞屋」で、一人のうら若き少女と出会う。
-										洞屋の壁には幼き日の瓜畑が描かれ、そこには塗り潰されたはずの「禁忌の呪文」が刻まれていた……。
-									</p>
-								</div>
-								<div className="bg-stone-950/60 p-8 border border-red-900/20 backdrop-blur-md">
-									<h5 className="text-[10px] font-black mb-6 tracking-[0.4em] text-red-900 uppercase border-b border-red-900/20 pb-2">【ソウルイベント：真羽の残響】</h5>
-									<p className="text-xs leading-relaxed text-gray-400">
-										豊川郷の「紅黒の歪み」の中で、真羽の人間性が神格への強烈な拒絶反応を起こす。
-										プレイヤーは、彼女を「聖ガミ」として君臨させ続けるか、それとも苦悩に満ちた「真羽」という一人の少女として向き合うか、残酷な選択を迫られる。
-									</p>
-								</div>
-							</div>
-						</div>
-					);
-                   case 'character':
-					return (
-						<div className="max-w-7xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] font-noto w-full max-h-[82vh] overflow-y-auto custom-scroll">
-							<div className="text-center mb-14">
-								<h3 className="text-2xl tracking-[0.5em] text-white font-bold uppercase">Cast List</h3>
-								<p className="text-[10px] text-gray-600 tracking-[0.3em] mt-2 font-cinzel">主要登場人物</p>
-							</div>
-							<div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-14">
-								{CAST_MEMBERS.map((member) => (
-									<div key={member.key} className="flex flex-col items-center group">
-										<div className={`relative w-full aspect-[3/4] mb-6 border p-1 bg-black/40 overflow-hidden ${
-											member.color === 'white' ? 'border-gray-800' :
-											member.color === 'ice' ? 'border-blue-300/20' :
-											member.color === 'sea' ? 'border-cyan-900/30' :
-											'border-red-900/20'
-										}`}>
-											<img
-												src={CHARACTER_ASSETS[member.key]}
-												className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100"
-												onError={(e) => {
-													e.currentTarget.style.opacity = '0.12';
-													e.currentTarget.style.filter = 'grayscale(1)';
-												}}
-											/>
-											<div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700 shadow-[inset_0_0_35px_rgba(195,163,98,0.16)]"></div>
-										</div>
-										<h4 className={`text-xl font-bold mb-1 ${
-											member.color === 'white' ? 'text-white' :
-											member.color === 'ice' ? 'text-blue-100' :
-											member.color === 'sea' ? 'text-cyan-100' :
-											'text-[#c3a362]'
-										}`}>{member.name}</h4>
-										<p className={`text-[9px] tracking-[0.3em] font-black mb-4 ${
-											member.color === 'white' ? 'text-gray-600' :
-											member.color === 'ice' ? 'text-blue-300/60' :
-											member.color === 'sea' ? 'text-cyan-400/50' :
-											'text-red-900'
-										}`}>{member.title}</p>
-										<p className="text-[11px] leading-relaxed text-gray-500 text-center px-4 opacity-0 group-hover:opacity-100 transition-opacity">
-											{member.description}
-										</p>
-									</div>
-								))}
-							</div>
-						</div>
-					);
-
+                        return (
+                            <div className="max-w-4xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] font-noto flex flex-col items-center">
+                                <div className="mb-12 border-b border-red-900/30 pb-8 text-center w-full">
+                                    <h3 className="text-2xl tracking-[0.5em] mb-4 text-red-800 font-bold uppercase text-center">{CONTENT.world_title}</h3>
+                                    <p className={`text-xs tracking-[0.5em] italic transition-all duration-700 ${etherSight ? 'ether-glitch text-lg text-blue-400' : 'text-gray-600'}`}>{CONTENT.world_quote}</p>
+                                </div>
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 w-full">
+                                    <div className="space-y-6">
+                                        <h4 className="text-lg font-bold border-l-4 border-red-900 pl-4 text-white tracking-widest uppercase">{CONTENT.world_h4}</h4>
+                                        <p className="text-sm leading-loose tracking-[0.15em] text-gray-400">{CONTENT.world_p1}</p>
+                                    </div>
+                                    <div className="bg-stone-950/60 p-8 border border-red-900/20 backdrop-blur-md">
+                                        <h5 className="text-[10px] font-black mb-6 tracking-[0.4em] text-red-900 uppercase border-b border-red-900/20 pb-2">{CONTENT.world_event}</h5>
+                                        <p className="text-xs leading-relaxed text-gray-400">{CONTENT.world_p2}</p>
+                                    </div>
+                                </div>
+                            </div>
+                        );
+                    case 'character':
+                        return (
+                            <div className="max-w-7xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] font-noto w-full max-h-[82vh] overflow-y-auto custom-scroll">
+                                <div className="text-center mb-14">
+                                    <h3 className="text-2xl tracking-[0.5em] text-white font-bold uppercase">{CONTENT.cast_title}</h3>
+                                    <p className="text-[10px] text-gray-600 tracking-[0.3em] mt-2 font-cinzel">{CONTENT.cast_sub}</p>
+                                </div>
+                                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-14">
+                                    {CAST_MEMBERS.map((member) => (
+                                        <div key={member.key} className="flex flex-col items-center group">
+                                            <div className={`relative w-full aspect-[3/4] mb-6 border p-1 bg-black/40 overflow-hidden ${member.color === 'white' ? 'border-gray-800' : member.color === 'ice' ? 'border-blue-300/20' : member.color === 'sea' ? 'border-cyan-900/30' : 'border-red-900/20'}`}>
+                                                <img src={CHARACTER_ASSETS[member.key]} alt={`${member.name} ${member.title} character art from Revenant of Tsushima`} className="w-full h-full object-cover grayscale opacity-70 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000 scale-105 group-hover:scale-100" />
+                                                <div className="absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700 shadow-[inset_0_0_35px_rgba(195,163,98,0.16)]"></div>
+                                            </div>
+                                            <h4 className={`text-xl font-bold mb-1 ${member.color === 'white' ? 'text-white' : member.color === 'ice' ? 'text-blue-100' : member.color === 'sea' ? 'text-cyan-100' : 'text-[#c3a362]'}`}>{member.name}</h4>
+                                            <p className={`text-[9px] tracking-[0.3em] font-black mb-4 ${member.color === 'white' ? 'text-gray-600' : member.color === 'ice' ? 'text-blue-300/60' : member.color === 'sea' ? 'text-cyan-400/50' : 'text-red-900'}`}>{member.title}</p>
+                                            <p className="text-[11px] leading-relaxed text-gray-500 text-center px-4 opacity-0 group-hover:opacity-100 transition-opacity">{member.description}</p>
+                                        </div>
+                                    ))}
+                                </div>
+                            </div>
+                        );
                     case 'system':
-					return (
-						<div className="max-w-6xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12 text-gray-300 font-noto">
-							{[
-								{ 
-									t: "神格安定度 (Godhood Stability)", 
-									d: "「聖ガミ」を自称する際、霊力は爆発的に上昇するが、周囲との拒絶反応（グリッチ効果）が増大する。神格に依存しすぎれば、それは人間性の完全な喪失を意味する。" 
-								},
-								{ 
-									t: "御守の負荷と社（やしろ）の儀", 
-									d: "亡霊の捕縛は生存のための手段に過ぎない。蓄積された霊魂は常にリスクを孕み、社での「超渡」を行わねば、聖ガミの意識が現実を侵食し、反噬（はんぜ）を招く。" 
-								},
-								{ 
-									t: "牛車：二人だけの流動聖域", 
-									d: "真羽と誠士が身を寄せる移動拠点。緩やかに進む車内は、聖ガミの緊張が解け、真羽が唯一「人間としての脆弱さ」を見せる安息の場所となる。" 
-								},
-								{ 
-									t: "観霊（かんれい）と手印封神", 
-									d: "聖ガミの俯瞰視点から霊界の残響を暴く能力。正確な「手印（しゅいん）」を刻むことで、暴走する霊脈を強制的、あるいは慈悲深く干渉し、赦免する。" 
-								}
-							].map((item, i) => (
-								<div key={i} className="flex flex-col items-center md:items-start group border-t border-gray-900 pt-6">
-									<h4 className="text-lg font-bold tracking-[0.2em] text-[#c3a362] mb-3 group-hover:text-white transition-colors">{item.t}</h4>
-									<p className="text-xs leading-relaxed tracking-[0.15em] opacity-60 text-center md:text-left">{item.d}</p>
-								</div>
-							))}
-						</div>
-					);
-				default: return null;
+                        return (
+                            <div className="max-w-6xl px-8 py-12 animate-[fadeIn_0.8s_ease-out] grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-12 text-gray-300 font-noto">
+                                {SYSTEM_ITEMS.map((item, i) => (
+                                    <div key={i} className="flex flex-col items-center md:items-start group border-t border-gray-900 pt-6">
+                                        <h4 className="text-lg font-bold tracking-[0.2em] text-[#c3a362] mb-3 group-hover:text-white transition-colors">{item.t}</h4>
+                                        <p className="text-xs leading-relaxed tracking-[0.15em] opacity-60 text-center md:text-left">{item.d}</p>
+                                    </div>
+                                ))}
+                            </div>
+                        );
+                    default: return null;
                 }
             };
 
             return (
                 <div className="relative w-screen h-screen bg-black overflow-hidden flex font-noto">
-                    {/* 1. 背景圖層 */}
                     <div className="absolute inset-0 w-full h-full bg-layer bg-cover transition-all duration-[1.5s] ease-in-out opacity-45"
-                        style={{ 
-                            backgroundImage: `url(${BACKGROUNDS[activeTab]?.url || BACKGROUNDS['home'].url})`, 
-                            backgroundPosition: BACKGROUNDS[activeTab]?.pos || 'center' 
-                        }}
-                    >
+                        style={{ backgroundImage: `url(${BACKGROUNDS[activeTab]?.url || BACKGROUNDS.home.url})`, backgroundPosition: BACKGROUNDS[activeTab]?.pos || 'center' }}>
                         <div className="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent"></div>
                         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#070304]"></div>
                     </div>
 
-                    {/* 2. 品牌 Header - 已修正外部連結功能 */}
-					<div className="absolute top-8 left-10 z-50 flex items-center gap-6">
-						<a 
-							href="https://www.aurora-studio.org" 
-							target="_blank" 
-							rel="noopener noreferrer"
-							className="block"
-						>
-							<img 
-								src={AURORA_A_LOGO} 
-								className="w-14 h-14 object-contain filter drop-shadow-[0_0_15px_rgba(255,255,255,0.4)] cursor-pointer hover:scale-110 transition-all duration-500" 
-								alt="Aurora Studio Logo"
-							/>
-						</a>
-						<div 
-							className="flex flex-col border-l border-[#8b0000]/40 pl-6 cursor-pointer group"
-							onClick={() => window.open('https://www.aurora-studio.org', '_blank')}
-						>
-							<span className="text-[10px] text-gray-500 tracking-[0.5em] font-cinzel uppercase mb-1 opacity-60 group-hover:text-white transition-colors">
-								Produced by
-							</span>
-							<span className="text-sm text-[#c3a362] tracking-[0.3em] font-black font-cinzel group-hover:text-white transition-colors">
-								AURORA STUDIO
-							</span>
-						</div>
-					</div>
+                    <div className="absolute top-8 left-10 z-50 flex items-center gap-6">
+                        <a href="https://www.aurora-studio.org" target="_blank" rel="noopener noreferrer" className="block">
+                            <img src={AURORA_A_LOGO} className="w-14 h-14 object-contain filter drop-shadow-[0_0_15px_rgba(255,255,255,0.4)] cursor-pointer hover:scale-110 transition-all duration-500" alt="Aurora Studio Logo" />
+                        </a>
+                        <div className="flex flex-col border-l border-[#8b0000]/40 pl-6 cursor-pointer group" onClick={() => window.open('https://www.aurora-studio.org', '_blank')}>
+                            <span className="text-[10px] text-gray-500 tracking-[0.5em] font-cinzel uppercase mb-1 opacity-60 group-hover:text-white transition-colors">Produced by</span>
+                            <span className="text-sm text-[#c3a362] tracking-[0.3em] font-black font-cinzel group-hover:text-white transition-colors">AURORA STUDIO</span>
+                        </div>
+                    </div>
 
-                    {/* 3. 齒輪開關 (右上角固定) */}
-                    <div className="absolute top-8 right-10 z-[100] w-14 h-14 cursor-pointer group" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+                    <button aria-label="Open menu" className="absolute top-8 right-10 z-[100] w-14 h-14 cursor-pointer group" onClick={() => setIsMenuOpen(!isMenuOpen)}>
                         <svg viewBox="0 0 100 100" className={`absolute inset-0 w-full h-full text-[#c3a362] transition-transform duration-[1.5s] ${isMenuOpen ? 'rotate-[360deg]' : 'rotate-0'}`}>
                             <circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" strokeWidth="1.5" strokeDasharray="6 4" />
                             {Array.from({length: 12}).map((_, i) => (<path key={i} d="M48 2 L52 2 L54 10 L46 10 Z" fill="currentColor" transform={`rotate(${i * 30} 50 50)`} />))}
@@ -404,20 +272,17 @@
                             <span className={`text-[#c3a362] font-cinzel text-xl transition-all duration-700 ${isMenuOpen ? 'scale-100 rotate-0' : 'scale-0 rotate-90 absolute'}`}>X</span>
                             <div className={`flex flex-col gap-1 transition-all duration-700 ${isMenuOpen ? 'scale-0 -rotate-90 absolute' : 'scale-100 rotate-0'}`}><div className="w-5 h-[1.5px] bg-[#c3a362]" /><div className="w-5 h-[1.5px] bg-[#c3a362]" /><div className="w-5 h-[1.5px] bg-[#c3a362]" /></div>
                         </div>
-                    </div>
+                    </button>
 
-                    {/* 🏆 4. 全域置中 Logo (中軸線) */}
                     <div className={`absolute left-0 w-full flex justify-center pointer-events-none z-50 transition-all duration-[1s] ease-[cubic-bezier(0.25,0.46,0.45,0.94)] ${isMenuOpen ? 'md:pr-80' : 'pr-0'} ${activeTab === 'home' ? 'top-[16%] md:top-[14%]' : 'top-8 md:top-10'}`}>
-                        <img src={PROJECT_BRUSH_LOGO} className={`filter drop-shadow-[0_0_25px_rgba(139,0,0,0.8)] transition-all duration-[1s] ${activeTab === 'home' ? 'w-[420px] md:w-[580px]' : 'w-[200px] md:w-[280px] opacity-40'}`} />
+                        <img src={PROJECT_BRUSH_LOGO} alt="Revenant of Tsushima 津島・魂鬼 official logo" className={`filter drop-shadow-[0_0_25px_rgba(139,0,0,0.8)] transition-all duration-[1s] ${activeTab === 'home' ? 'w-[420px] md:w-[580px]' : 'w-[200px] md:w-[280px] opacity-40'}`} />
                     </div>
 
-                    {/* 5. 置中內容容器 */}
                     <div className={`flex-1 h-full relative flex flex-col items-center justify-center pt-24 pb-12 transition-all duration-[0.8s] ${isMenuOpen ? 'md:pr-80' : 'pr-0'}`}>
                         {renderContent()}
                         <div className="absolute bottom-10 w-full text-[9px] text-gray-700 tracking-[0.5em] font-cinzel text-center opacity-40">© 2026 AURORA STUDIO. ALL RIGHTS RESERVED.</div>
                     </div>
 
-                    {/* 6. 右側劇場選單 */}
                     <div className={`absolute right-0 top-0 h-full w-72 md:w-80 panel-texture flex flex-col justify-center px-12 z-50 border-l border-[#8b0000]/20 transform transition-transform duration-[0.8s] ${isMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
                         <div className="mb-14 flex flex-col items-start gap-2 cursor-pointer group" onClick={() => setEtherSight(!etherSight)}>
                             <div className="flex items-center gap-4">
@@ -433,8 +298,14 @@
                                 </div>
                             ))}
                         </div>
+                        <div className="mt-12 border-t border-[#c3a362]/10 pt-8">
+                            <div className="text-[9px] text-gray-600 tracking-[0.5em] font-cinzel mb-4">LANGUAGE</div>
+                            <div className="flex flex-col gap-2 text-[11px] tracking-[0.25em] font-cinzel">
+                                {LANGUAGE_LINKS.map((link) => <a key={link.href} href={link.href} className="text-[#c3a362]/70 hover:text-white transition-colors">{link.label}</a>)}
+                            </div>
+                        </div>
                         <div className="absolute bottom-16 left-12 flex gap-5">
-                            <div className="w-11 h-11 border border-[#c3a362]/20 flex items-center justify-center hover:bg-[#c3a362]/10 cursor-pointer transform rotate-45 transition-all hover:rotate-0 group" onClick={(e) => { e.stopPropagation(); isPlaying ? audioRef.current.pause() : audioRef.current.play(); setIsPlaying(!isPlaying); }}>
+                            <div className="w-11 h-11 border border-[#c3a362]/20 flex items-center justify-center hover:bg-[#c3a362]/10 cursor-pointer transform rotate-45 transition-all hover:rotate-0 group" onClick={toggleAudio}>
                                 <span className="transform -rotate-45 text-sm">{isPlaying ? '♪' : '🔇'}</span>
                             </div>
                         </div>
