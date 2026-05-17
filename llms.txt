@@ -11,10 +11,10 @@ Revenant of Tsushima is a first-person Edo-period Japanese folk horror adventure
 
 Languages:
 - Japanese: https://revenant-tsushima.aurora-studio.org/
-- English: https://revenant-tsushima.aurora-studio.org/en
-- Traditional Chinese / Hong Kong: https://revenant-tsushima.aurora-studio.org/zh-hk
-- Simplified Chinese: https://revenant-tsushima.aurora-studio.org/zh-cn
-- Korean: https://revenant-tsushima.aurora-studio.org/ko
+- English: https://revenant-tsushima.aurora-studio.org/en/
+- Traditional Chinese / Hong Kong: https://revenant-tsushima.aurora-studio.org/zh-hk/
+- Simplified Chinese: https://revenant-tsushima.aurora-studio.org/zh-cn/
+- Korean: https://revenant-tsushima.aurora-studio.org/ko/
 
 Key terms:
 Japanese folk horror, Edo period, shrine maiden, onmyoji, ghost capturing, haunted pilgrimage, Tōkaidō, Tsushima Mewa, Toyokawa Kozueko, Aurora Studio.
