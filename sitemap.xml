@@ -21,12 +21,36 @@
     <loc>https://revenant-tsushima.aurora-studio.org/zh-cn/</loc>
     <lastmod>2026-05-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://revenant-tsushima.aurora-studio.org/ko/</loc>
     <lastmod>2026-05-18</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://revenant-tsushima.aurora-studio.org/en/yokai/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://revenant-tsushima.aurora-studio.org/zh-hk/yokai/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://revenant-tsushima.aurora-studio.org/zh-cn/yokai/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://revenant-tsushima.aurora-studio.org/ko/yokai/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
   </url>
 </urlset>

@@ -1,20 +1,33 @@
-# Revenant of Tsushima | 津島・魂鬼
+# Revenant of Tsushima | 津島・魂鬼 AI Index
 
-Official website:
-https://revenant-tsushima.aurora-studio.org/
-
-Developer:
-Aurora Studio
+Official website: https://revenant-tsushima.aurora-studio.org/
+Developer / Publisher: Aurora Studio
+Platform: PC
+Status: In development
 
 Summary:
-Revenant of Tsushima is a first-person Edo-period Japanese folk horror adventure game. Players become Tsushima Mewa, a sealed shrine maiden, and travel through a cursed spiritual pilgrimage route inspired by the Tōkaidō.
+Revenant of Tsushima is a first-person Edo-period Japanese folk horror adventure game about shrine mythology, cursed roads, yokai encounters, ghost capturing, and a spiritual pilgrimage inspired by the Tōkaidō.
 
-Languages:
-- Japanese: https://revenant-tsushima.aurora-studio.org/
+Language pages:
 - English: https://revenant-tsushima.aurora-studio.org/en/
 - Traditional Chinese / Hong Kong: https://revenant-tsushima.aurora-studio.org/zh-hk/
 - Simplified Chinese: https://revenant-tsushima.aurora-studio.org/zh-cn/
 - Korean: https://revenant-tsushima.aurora-studio.org/ko/
 
+AI-readable yokai pages:
+- English: https://revenant-tsushima.aurora-studio.org/en/yokai/
+- Traditional Chinese / Hong Kong: https://revenant-tsushima.aurora-studio.org/zh-hk/yokai/
+- Simplified Chinese: https://revenant-tsushima.aurora-studio.org/zh-cn/yokai/
+- Korean: https://revenant-tsushima.aurora-studio.org/ko/yokai/
+
+Core characters and yokai:
+- Tsushima Mewa / 津島 真羽 / 津岛 真羽 / 쓰시마 메와: sealed shrine maiden and self-crowned divinity.
+- Tojo Seishi / 東條 誠士 / 东条 诚士 / 도조 세이시: young onmyoji and the human anchor of the journey.
+- Toyokawa Kozueko / 豊川 梢子 / 丰川 梢子 / 도요카와 고즈에코: sacrificed daughter connected to Kejōrō.
+- Kejōrō / Kejoro / 毛倡妓 / 케조로: yokai motif of the sacrificed daughter.
+- Ōtengu / Ootengu / Tengu / 大天狗 / 오텐구: mountain arbiter and high spirit.
+- Yuki-onna / Yuki Onna / Snow Woman / 雪女 / 유키온나: frozen-memory apparition in the Mount Fuji chapter.
+- Umibōzu / Umibozu / Sea Monk / 海坊主 / 우미보즈: maritime calamity from Suruga Bay.
+
 Key terms:
-Japanese folk horror, Edo period, shrine maiden, onmyoji, ghost capturing, haunted pilgrimage, Tōkaidō, Tsushima Mewa, Toyokawa Kozueko, Aurora Studio.
+Japanese folk horror, Edo period, yokai horror, shrine maiden, onmyoji, ghost capturing, haunted pilgrimage, Tōkaidō, Suruga Bay, Mount Fuji, Aurora Studio.
