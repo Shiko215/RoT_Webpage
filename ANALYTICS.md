@@ -6,7 +6,7 @@ The five localized homepages load `/assets/config.js`, `/assets/analytics.js`, a
 
 The owner supplied `G-F03SVXP43T`, configured in `assets/config.js`. No Google Analytics script loads and no events are sent with an empty or invalid ID. The Measurement ID is public configuration, not a server secret.
 
-After configuration, the visitor must allow optional analytics before the Google tag loads. They can change their decision using Analytics settings in the footer. Declining disables collection; withdrawing consent disables future hits and removes the GA cookies for the supported host/domain paths. The consent choice is stored in the browser. The site disables Google signals and ad personalization.
+CookieYes client `5011bdef3dc014ab806f6f0d` manages consent. Analytics loads only when its analytics category is accepted. The integration handles initial/returning consent with `getCkyConsent()` and `cookieyes_banner_loaded`, and subsequent changes with `cookieyes_consent_update`. The footer button uses CookieYes’s `cky-banner-element` class to reopen preferences. No second consent dialog or local consent store is used. Declining disables collection. The site disables Google signals and ad personalization. CookieYes banner text, supported domains and language behavior remain managed by the owner’s CookieYes dashboard.
 
 ## Events
 

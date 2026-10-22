@@ -1,18 +1,29 @@
 'use strict';
 (() => {
  const id=window.ROT_CONFIG?.ga4MeasurementId || '';
- const enabled=/^G-[A-Z0-9]+$/.test(id);
- const locale=document.documentElement.lang;
- const copy={en:['Optional analytics','Allow Google Analytics to measure visits and demo-link clicks? Your choice does not affect the demo.','Allow analytics','No thanks','Analytics is not enabled yet.'],ja:['アクセス解析','Google Analyticsによる訪問と体験版リンクの計測を許可しますか？体験版の利用には影響しません。','許可する','許可しない','アクセス解析はまだ有効になっていません。'],'zh-HK':['可選網站分析','允許 Google Analytics 統計瀏覽及試玩連結點擊嗎？你的選擇不影響試玩。','允許分析','暫不允許','網站分析尚未啟用。'],'zh-CN':['可选网站分析','允许 Google Analytics 统计浏览及试玩链接点击吗？你的选择不影响试玩。','允许分析','暂不允许','网站分析尚未启用。'],ko:['선택적 방문 분석','Google Analytics의 방문 및 데모 링크 클릭 측정을 허용할까요? 데모 이용에는 영향을 주지 않습니다.','허용','허용 안 함','방문 분석이 아직 활성화되지 않았습니다.']}[locale] || ['Analytics','Allow analytics?','Allow','Decline','Analytics is not enabled yet.'];
- let consent='';try{consent=localStorage.getItem('rot-analytics-consent') || '';}catch{}
- let loaded=false;
+ if(!/^G-[A-Z0-9]+$/.test(id))return;
+ let allowed=false,loaded=false;
  window.dataLayer=window.dataLayer || [];
- function gtag(){window.dataLayer.push(arguments);}
- function start(){if(!enabled || loaded || consent!=='granted')return;loaded=true;window.gtag=gtag;gtag('js',new Date());gtag('config',id,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.append(script);}
- function track(name,params={}){if(enabled && consent==='granted'){gtag('event',name,{...params,site_language:locale});}}
- function save(value){consent=value;try{localStorage.setItem('rot-analytics-consent',value);}catch{}window['ga-disable-'+id]=value!=='granted';if(value==='granted')start();else{document.cookie.split(';').forEach(part=>{const name=part.trim().split('=')[0];if(name==='_ga'||name.startsWith('_ga_')){for(const domain of ['',location.hostname,'.aurora-studio.org'])document.cookie=name+'=; Max-Age=0; path=/'+(domain?'; domain='+domain:'');}});}}
- function show(){if(document.querySelector('.analytics-dialog'))return;const dialog=document.createElement('dialog');dialog.className='analytics-dialog';const title=document.createElement('h2');title.id='analytics-title';title.textContent=copy[0];dialog.setAttribute('aria-labelledby',title.id);const desc=document.createElement('p');desc.textContent=enabled?copy[1]:copy[4];dialog.append(title,desc);const actions=document.createElement('div');actions.className='actions';if(enabled){for(const [label,value] of [[copy[2],'granted'],[copy[3],'denied']]){const button=document.createElement('button');button.className='button';button.textContent=label;button.onclick=()=>{save(value);dialog.close();};actions.append(button);}}else{const button=document.createElement('button');button.className='button';button.textContent='OK';button.onclick=()=>dialog.close();actions.append(button);}dialog.append(actions);dialog.addEventListener('close',()=>dialog.remove());document.body.append(dialog);dialog.showModal();}
- document.querySelectorAll('.analytics-settings').forEach(button=>button.addEventListener('click',show));
- document.addEventListener('click',event=>{const target=event.target.closest('[data-track],[data-video]');if(!target)return;if(target.dataset.video)track('trailer_play',{video_id:target.dataset.video});else track(target.dataset.track,{placement:target.dataset.placement || 'footer'});});
- if(enabled){window['ga-disable-'+id]=consent!=='granted';if(consent==='granted')start();else if(!consent)show();}
+ window.gtag=window.gtag || function(){window.dataLayer.push(arguments);};
+ const gtag=window.gtag;
+ window['ga-disable-'+id]=true;
+ gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+ function update(granted){
+  allowed=granted===true;window['ga-disable-'+id]=!allowed;
+  gtag('consent','update',{analytics_storage:allowed?'granted':'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  if(!allowed||loaded)return;
+  loaded=true;gtag('js',new Date());
+  gtag('config',id,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
+  const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.append(script);
+ }
+ function readConsent(){if(typeof window.getCkyConsent!=='function')return;try{const consent=window.getCkyConsent();update(consent?.categories?.analytics===true);}catch{update(false);}}
+ document.addEventListener('cookieyes_banner_loaded',readConsent);
+ document.addEventListener('cookieyes_consent_update',event=>{if(Array.isArray(event.detail?.accepted))update(event.detail.accepted.includes('analytics'));else readConsent();});
+ readConsent();
+ document.addEventListener('click',event=>{
+  if(!allowed)return;
+  const target=event.target.closest('[data-track],[data-video]');if(!target)return;
+  if(target.dataset.video)gtag('event','trailer_play',{video_id:target.dataset.video,site_language:document.documentElement.lang});
+  else gtag('event',target.dataset.track,{placement:target.dataset.placement||'footer',site_language:document.documentElement.lang});
+ });
 })();
