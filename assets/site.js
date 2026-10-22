@@ -12,7 +12,7 @@ const bgmStatus=document.querySelector('.bgm-status');
 if(bgm && bgmButton){
  bgm.volume=0.4;
  function syncMusic(){const playing=!bgm.paused;bgmButton.setAttribute('aria-pressed',String(playing));const label=playing?bgmButton.dataset.pauseLabel:bgmButton.dataset.playLabel;bgmButton.setAttribute('aria-label',label);bgmButton.querySelector('[data-bgm-label]').textContent=label;}
- bgmButton.addEventListener('click',async()=>{bgmStatus.textContent='';if(!bgm.paused){bgm.pause();return;}bgmButton.disabled=true;try{if(bgm.error)bgm.load();await bgm.play();}catch{bgmStatus.textContent=bgmButton.dataset.errorLabel;}finally{bgmButton.disabled=false;syncMusic();}});
+ bgmButton.addEventListener('click',async()=>{bgmStatus.textContent='';if(!bgm.paused){bgm.pause();return;}try{if(bgm.error)bgm.load();await bgm.play();}catch(error){if(error.name!=='AbortError')bgmStatus.textContent=bgmButton.dataset.errorLabel;}finally{syncMusic();}});
  bgm.addEventListener('play',syncMusic);
  bgm.addEventListener('pause',syncMusic);
  bgm.addEventListener('error',()=>{syncMusic();bgmStatus.textContent=bgmButton.dataset.errorLabel;});

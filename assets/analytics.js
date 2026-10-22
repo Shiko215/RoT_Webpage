@@ -16,8 +16,9 @@
   gtag('config',id,{send_page_view:true,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:location.origin+location.pathname});
   const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(id);document.head.append(script);
  }
- function readConsent(){if(typeof window.getCkyConsent!=='function')return;try{const consent=window.getCkyConsent();update(consent?.categories?.analytics===true);}catch{update(false);}}
+ function readConsent(event){try{if(typeof window.getCkyConsent==='function'){update(window.getCkyConsent()?.categories?.analytics===true);return;}if(event?.detail?.categories){update(event.detail.categories.analytics===true);return;}const cookie=document.cookie.split(';').map(part=>part.trim()).find(part=>part.startsWith('cookieyes-consent='));const value=cookie?decodeURIComponent(cookie.slice('cookieyes-consent='.length)):'';update(/(?:^|,)analytics:yes(?:,|$)/.test(value));}catch{update(false);}}
  document.addEventListener('cookieyes_banner_loaded',readConsent);
+ document.addEventListener('cookieyes_banner_load',readConsent);
  document.addEventListener('cookieyes_consent_update',event=>{if(Array.isArray(event.detail?.accepted))update(event.detail.accepted.includes('analytics'));else readConsent();});
  readConsent();
  document.addEventListener('click',event=>{
