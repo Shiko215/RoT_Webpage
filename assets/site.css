@@ -18,3 +18,12 @@
 .portrait{background:radial-gradient(ellipse at 50% 65%,#3c101a,#130509 70%)}.cast-card .portrait img{object-fit:contain}.screenshot-grid figcaption{line-height:1.7}
 
 @media(max-width:720px){.mobile-nav{max-height:calc(100dvh - 76px);overflow-y:auto;overscroll-behavior:contain}}
+
+/* Steam storefront announcement, separate from full game release */
+.steam-announcement{position:relative;padding:18px 0;background:linear-gradient(100deg,#171015,#271a1e 54%,#15171c);border-top:1px solid rgba(217,166,91,.45);border-bottom:1px solid rgba(217,166,91,.4)}
+.steam-announcement-inner{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.steam-announcement-copy{display:grid;gap:5px;flex:1 1 350px}
+.steam-announcement-title{margin:0;color:#e9c38d;font-size:clamp(1rem,2vw,1.3rem);font-weight:700;letter-spacing:.055em}
+.steam-announcement-desc{margin:0;color:#ece2d9;font-size:.94rem;line-height:1.65}
+.steam-announcement .button{white-space:normal;text-align:center}
+@media(max-width:600px){.steam-announcement{padding:18px 0}.steam-announcement .button{width:100%}}
