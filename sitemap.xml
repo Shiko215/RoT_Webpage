@@ -53,4 +53,9 @@
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
   </url>
+  <url><loc>https://revenant-tsushima.aurora-studio.org/fan-guidelines/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://revenant-tsushima.aurora-studio.org/en/fan-guidelines/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://revenant-tsushima.aurora-studio.org/zh-hk/fan-guidelines/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://revenant-tsushima.aurora-studio.org/zh-cn/fan-guidelines/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
+  <url><loc>https://revenant-tsushima.aurora-studio.org/ko/fan-guidelines/</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.65</priority></url>
 </urlset>
