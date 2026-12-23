@@ -53,3 +53,4 @@
 
 .cast-number{font-size:10px;letter-spacing:.22em;color:var(--gold);margin:0 0 8px}.cast-hook{font-size:15px;line-height:1.7;color:var(--paper);margin:14px 0 8px;font-style:italic}.cast-abilities{font-size:11px;letter-spacing:.04em;color:var(--muted);line-height:1.8}.cast-link{margin-top:12px;font-size:12px}.cast-link a{color:var(--accent)}
 .site-footer{padding-bottom:110px}
+#story .split{align-items:start}.story-image{object-fit:cover}
