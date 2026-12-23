@@ -3,18 +3,29 @@
 Official website: https://revenant-tsushima.aurora-studio.org/
 Developer / Publisher: Aurora Studio
 Platform: PC
-Status: In development
+Status: In development — free playable demo live on Steam since November 2026; full game release date to be announced
 
 Summary:
 Revenant of Tsushima is a first-person Edo-period Japanese folk horror adventure game about shrine mythology, cursed roads, yokai encounters, ghost capturing, and a spiritual pilgrimage inspired by the Tōkaidō.
 
+Key links:
+- Steam (free demo + wishlist): https://store.steampowered.com/app/5529920/
+- itch.io demo: https://shikosama.itch.io/revenant-of-tsushima
+- Press kit: https://revenant-tsushima.aurora-studio.org/press-kit/
+- Official Trailer 3: https://youtu.be/SxyFXyfVk7w
+- Character 01 introduction (Tsushima Mewa): https://shikosama.itch.io/revenant-of-tsushima/devlog/1871013/character-01-tsushima-mewa-the-cuter-she-looks-the-less-she-should-exist
+- X: https://x.com/RoT_Official_jp
+- Instagram / Threads: @aurora._.studio.hk
+
 Language pages:
+- Japanese: https://revenant-tsushima.aurora-studio.org/
 - English: https://revenant-tsushima.aurora-studio.org/en/
 - Traditional Chinese / Hong Kong: https://revenant-tsushima.aurora-studio.org/zh-hk/
 - Simplified Chinese: https://revenant-tsushima.aurora-studio.org/zh-cn/
 - Korean: https://revenant-tsushima.aurora-studio.org/ko/
 
 AI-readable yokai pages:
+- Japanese: https://revenant-tsushima.aurora-studio.org/yokai/
 - English: https://revenant-tsushima.aurora-studio.org/en/yokai/
 - Traditional Chinese / Hong Kong: https://revenant-tsushima.aurora-studio.org/zh-hk/yokai/
 - Simplified Chinese: https://revenant-tsushima.aurora-studio.org/zh-cn/yokai/
